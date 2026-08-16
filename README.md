@@ -38,7 +38,8 @@ This repository is intended for students, developers, creators, and professional
 21. HeyGen – https://www.heygen.com  
 22. D-ID – https://www.d-id.com  
 23. Pictory – https://pictory.ai  
-24. Opus Clip – https://www.opus.pro  
+24. videos.social – https://videos.social/?utm_source=ultimate-ai-tools-directory&utm_medium=directory&utm_campaign=listing-wave-d  
+25. Opus Clip – https://www.opus.pro  
 25. Fliki – https://fliki.ai  
 26. Descript – https://www.descript.com  
 27. Gling – https://gling.ai  
